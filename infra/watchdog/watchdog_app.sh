@@ -45,7 +45,7 @@ check_heartbeat() {
 send_alert() {
     MSG="$1"
 
-    curl -s --cacert "$CERT" POST "$URL:$PORT/alert" \
+    curl -s --cacert "$CERT" "$URL:$PORT/alert" \
         -H "Content-Type: application/json" \
         -H "X-API-KEY: $API_KEY" \
         -d "{\"device\":\"$DEVICE\",\"message\":\"$MSG\"}" \
