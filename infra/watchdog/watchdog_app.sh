@@ -84,7 +84,6 @@ while true; do
 	else
 	    FAIL=0
 	fi
-	ֶֶֶ
 
     if [ $FAIL -ge $MAX_FAIL ]; then
         MSG="Reboot système (freeze détecté)"
